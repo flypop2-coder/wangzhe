@@ -1,0 +1,17 @@
+{
+  "name": "wangzhe-workspace",
+  "private": true,
+  "scripts": {
+    "start": "npm --prefix douyin-mini-game run preview",
+    "test": "npm --prefix douyin-mini-game test",
+    "build": "node tools/bundle-engines.cjs && node tools/build-mini.cjs",
+    "android:run": "npm --prefix legacy run android:run",
+    "legacy:web": "npm --prefix legacy start",
+    "bundle": "node tools/bundle-engines.cjs",
+    "test:heroes": "node tools/check-heroes.cjs",
+    "test:3d": "node tools/check-3d.cjs",
+    "test:mini-runtime": "node tools/check-mini-runtime.cjs",
+    "test:combat": "node tools/check-combat.cjs",
+    "demo": "node tools/record-demo.cjs"
+  }
+}

@@ -1,0 +1,222 @@
+{
+  "swing": {
+    "seconds": 0.38,
+    "samples": [
+      "battle/swing.wav",
+      "inventory/cloth.wav"
+    ],
+    "synthesis": false,
+    "sha256": "588fddf4d587101d2b78631f2966ae4e1affadfa6e4e1728040b6b3e0ae108a4"
+  },
+  "impact": {
+    "seconds": 0.5,
+    "samples": [
+      "bfh1_hit_04.ogg",
+      "inventory/armor-light.wav"
+    ],
+    "synthesis": true,
+    "sha256": "d03122721ac8e15a70eb595d0063ab5eb23c22ae9cd2b2c9a59fbcfa15c3ea86"
+  },
+  "impact-b": {
+    "seconds": 0.55,
+    "samples": [
+      "bfh1_hit_07.ogg",
+      "bfh1_wood_hit_03.ogg"
+    ],
+    "synthesis": true,
+    "sha256": "2c07c09ce844ea50dea4f7b3ecee1206de2e21a55a8bdfc6f7bbf484cbdd66d4"
+  },
+  "metal-hit": {
+    "seconds": 0.72,
+    "samples": [
+      "bfh1_metal_hit_02.ogg",
+      "inventory/chainmail1.wav"
+    ],
+    "synthesis": true,
+    "sha256": "357088ebbe085e80da508a4746e2401e7d79145b853b0e97d4e542ac0eea5580"
+  },
+  "stone-hit": {
+    "seconds": 0.73,
+    "samples": [
+      "bfh1_rock_hit_01.ogg",
+      "bfh1_rock_falling_05.ogg"
+    ],
+    "synthesis": true,
+    "sha256": "030185e941cd2bcdca35e2424d9b41fec07b7464c59ccdd2e68b56f11fe8ed72"
+  },
+  "tower": {
+    "seconds": 0.68,
+    "samples": [
+      "battle/magic1.wav",
+      "battle/swing3.wav"
+    ],
+    "synthesis": true,
+    "sha256": "0665f8ffe183ac61a22dfee072d5df6935606fa59e4a58d7e4ce30c4845c768c"
+  },
+  "step-a": {
+    "seconds": 0.22,
+    "samples": [
+      "inventory/cloth-heavy.wav",
+      "bfh1_wood_hit_01.ogg"
+    ],
+    "synthesis": true,
+    "sha256": "082dd915f76967c995357746253985feeed20f02a1ef47f7e2cea07beb11e5e0"
+  },
+  "step-b": {
+    "seconds": 0.24,
+    "samples": [
+      "inventory/cloth.wav",
+      "bfh1_hit_12.ogg"
+    ],
+    "synthesis": true,
+    "sha256": "7f6df7446ce992ebb74b3a1d81659d5995339f47b8da6872dc6e8801c2c3a3ac"
+  },
+  "splash": {
+    "seconds": 0.39,
+    "samples": [
+      "splash_10.ogg",
+      "inventory/cloth.wav"
+    ],
+    "synthesis": true,
+    "sha256": "fb44f10a0e224f4c5ed2201528aaca75d6898c9d91feca7eda7577dbb85740bc"
+  },
+  "river": {
+    "seconds": 15,
+    "samples": [
+      "river.wav"
+    ],
+    "synthesis": false,
+    "sha256": "3da71af7c8f2753fade519585ba1e7758da84718dbf146da8d1e510808d0dbdb"
+  },
+  "niulai-charge": {
+    "seconds": 0.85,
+    "samples": [
+      "battle/swing3.wav",
+      "inventory/cloth-heavy.wav",
+      "bfh1_wood_hit_03.ogg"
+    ],
+    "synthesis": true,
+    "sha256": "ca92d9a5dfe8dc54518445bc3882c1bc002ed63209b9c47ec17bd8cb7c07e049"
+  },
+  "niulai-quake": {
+    "seconds": 1.35,
+    "samples": [
+      "bfh1_rock_breaking_02.ogg",
+      "bfh1_rock_falling_01.ogg",
+      "bfh1_rock_falling_05.ogg"
+    ],
+    "synthesis": true,
+    "sha256": "cda02730262d6a4169ea04997681b0906f6b99099244fd935ec32cea0e303504"
+  },
+  "naiwa-hop": {
+    "seconds": 0.85,
+    "samples": [
+      "splash_06.ogg",
+      "inventory/bubble3.wav",
+      "battle/swing2.wav",
+      "inventory/bubble2.wav"
+    ],
+    "synthesis": false,
+    "sha256": "164554cd98a4f44ff8efb5570b61b61ed6daaa0a4a365cbf3ec399c16f4b3353"
+  },
+  "naiwa-wave": {
+    "seconds": 1.25,
+    "samples": [
+      "splash_01.ogg",
+      "inventory/bubble.wav",
+      "inventory/bubble2.wav",
+      "battle/magic1.wav"
+    ],
+    "synthesis": true,
+    "sha256": "7b8247ab59fe44f548142e43cbaec9a6a0564100117c8bd2d4d19d2958a2c658"
+  },
+  "kangaroo-jump": {
+    "seconds": 0.85,
+    "samples": [
+      "battle/swing2.wav",
+      "inventory/cloth.wav",
+      "bfh1_hit_08.ogg"
+    ],
+    "synthesis": true,
+    "sha256": "b180d1f41976f77fd51550655c74b5fa808bd1bba302c13fefc45034fa50b7da"
+  },
+  "kangaroo-bomb": {
+    "seconds": 1.15,
+    "samples": [
+      "bfh1_wood_breaking_02.ogg",
+      "bfh1_wood_falling_02.ogg",
+      "inventory/metal-small1.wav"
+    ],
+    "synthesis": true,
+    "sha256": "2bd0905d27a33a097699f480c99b15940f52572f77f106f33c7d62ac2edc97a7"
+  },
+  "sentinel-palm": {
+    "seconds": 0.95,
+    "samples": [
+      "bfh1_metal_hit_04.ogg",
+      "bfh1_glass_hit_01.ogg",
+      "battle/swing.wav"
+    ],
+    "synthesis": true,
+    "sha256": "d9d43825cf792d5fb5d7df1856b00389751cb2daef40561054476fe16bad363a"
+  },
+  "sentinel-storm": {
+    "seconds": 2.38,
+    "samples": [
+      "thunder.wav",
+      "bfh1_glass_breaking_02.ogg",
+      "battle/magic1.wav"
+    ],
+    "synthesis": true,
+    "sha256": "dc158a88b124011c3996b34ab3542876f69da52046aaf4de18bc79514513839c"
+  },
+  "heal": {
+    "seconds": 1.15,
+    "samples": [
+      "inventory/bubble2.wav"
+    ],
+    "synthesis": true,
+    "sha256": "0f44fd1e6e14bae237842c6ec8ebdf935b99ea2e58d9f6195f93eb236b481f73"
+  },
+  "recall": {
+    "seconds": 3.2,
+    "samples": [
+      "battle/spell.wav"
+    ],
+    "synthesis": true,
+    "sha256": "465b42b357dbf620e3bb2cfb7eb6d17c39ac1486372ebedef706f64b9480da10"
+  },
+  "buy": {
+    "seconds": 0.6,
+    "samples": [
+      "inventory/coin.wav"
+    ],
+    "synthesis": false,
+    "sha256": "21bef8f7fff5b5a03f7ba94d98879748691729c08d1af4940ed662257a77525b"
+  },
+  "collapse": {
+    "seconds": 1.85,
+    "samples": [
+      "bfh1_rock_breaking_01.ogg",
+      "bfh1_wood_breaking_03.ogg",
+      "bfh1_rock_falling_03.ogg",
+      "bfh1_glass_falling_04.ogg"
+    ],
+    "synthesis": true,
+    "sha256": "f49e060947e302ced959ea026f8365d54c4575e243e93164d78e676c2745e259"
+  },
+  "victory": {
+    "seconds": 2.5,
+    "samples": [
+      "battle/sword-unsheathe.wav"
+    ],
+    "synthesis": true,
+    "sha256": "4215f33f03315148085d0900cc48c9002dfd8847a0bebe0d6838d747c952b994"
+  },
+  "defeat": {
+    "seconds": 2.2,
+    "samples": [],
+    "synthesis": true,
+    "sha256": "4b5ff47230c7fa3a4bc1a62c529e8fe6100d1787ced703d55e40aa256fa9803c"
+  }
+}

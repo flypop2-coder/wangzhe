@@ -1,0 +1,24 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.originalmoba'
+    compileSdk 35
+
+    defaultConfig {
+        applicationId 'com.originalmoba'
+        testInstrumentationRunner 'com.originalmoba.ProfileInstrumentation'
+        minSdk 26
+        targetSdk 35
+        versionCode 13
+        versionName '0.6.1'
+        ndk { abiFilters.addAll((project.findProperty('mobaAbis') ?: 'arm64-v8a').split(',')) }
+    }
+}
+
+dependencies {
+    implementation 'com.google.android.filament:filament-android:1.75.1'
+    implementation 'com.google.android.filament:gltfio-android:1.75.1'
+    implementation 'com.google.android.filament:filament-utils-android:1.75.1'
+}

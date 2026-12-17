@@ -1,0 +1,297 @@
+{
+  "version": 1,
+  "worldSize": 224,
+  "reference": "2026-09-09 USB training screenshots: reference/23-valley-layout-live.png, 25-jungle-obstacles.png, 27-river-pit.png, 28-outer-wall.png",
+  "note": "Manually interpreted layout. Rounded coordinates and mirrored occluded areas are approximations, not an exact extraction of the reference game map. Meshes are independently authored or CC0 artist assets.",
+  "strokes": [
+    {
+      "id": "north-west-spur",
+      "points": [
+        [
+          -63,
+          -85
+        ],
+        [
+          -59,
+          -73
+        ]
+      ],
+      "radius": 2.5,
+      "height": 5.2
+    },
+    {
+      "id": "north-inner-ridge",
+      "points": [
+        [
+          -32,
+          -88
+        ],
+        [
+          -17,
+          -88
+        ],
+        [
+          -8,
+          -86
+        ]
+      ],
+      "radius": 2.7,
+      "height": 5.5
+    },
+    {
+      "id": "west-long-ridge",
+      "points": [
+        [
+          -88,
+          -35
+        ],
+        [
+          -88,
+          -18
+        ],
+        [
+          -84,
+          -8
+        ],
+        [
+          -78,
+          -5
+        ]
+      ],
+      "radius": 3.2,
+      "height": 6.5
+    },
+    {
+      "id": "west-camp-divider",
+      "points": [
+        [
+          -73,
+          -33
+        ],
+        [
+          -70,
+          -23
+        ]
+      ],
+      "radius": 2.4,
+      "height": 4.6
+    },
+    {
+      "id": "river-west-spur",
+      "points": [
+        [
+          -31,
+          -8
+        ],
+        [
+          -18,
+          0
+        ]
+      ],
+      "radius": 2.8,
+      "height": 4.8
+    },
+    {
+      "id": "west-lower-ridge",
+      "points": [
+        [
+          -88,
+          10
+        ],
+        [
+          -88,
+          30
+        ]
+      ],
+      "radius": 3.2,
+      "height": 6.0
+    },
+    {
+      "id": "west-base-turn",
+      "points": [
+        [
+          -72,
+          38
+        ],
+        [
+          -62,
+          42
+        ],
+        [
+          -52,
+          35
+        ]
+      ],
+      "radius": 2.8,
+      "height": 4.8
+    },
+    {
+      "id": "mid-west-pocket",
+      "points": [
+        [
+          -34,
+          8
+        ],
+        [
+          -37,
+          20
+        ]
+      ],
+      "radius": 2.6,
+      "height": 4.5
+    },
+    {
+      "id": "mid-south-spur",
+      "points": [
+        [
+          -9,
+          20
+        ],
+        [
+          2,
+          30
+        ]
+      ],
+      "radius": 2.7,
+      "height": 4.8
+    },
+    {
+      "id": "south-inner-ridge",
+      "points": [
+        [
+          -30,
+          86
+        ],
+        [
+          -16,
+          87
+        ],
+        [
+          -3,
+          88
+        ]
+      ],
+      "radius": 2.8,
+      "height": 5.4
+    },
+    {
+      "id": "south-corner-ridge",
+      "points": [
+        [
+          18,
+          87
+        ],
+        [
+          29,
+          83
+        ]
+      ],
+      "radius": 2.9,
+      "height": 5.7
+    },
+    {
+      "id": "river-south-spur",
+      "points": [
+        [
+          57,
+          74
+        ],
+        [
+          63,
+          84
+        ]
+      ],
+      "radius": 2.6,
+      "height": 4.6
+    },
+    {
+      "id": "base-west-wing",
+      "points": [
+        [
+          -86,
+          47
+        ],
+        [
+          -75,
+          52
+        ]
+      ],
+      "radius": 2.7,
+      "height": 4.4
+    }
+  ],
+  "camps": [
+    {
+      "id": "blue-buff",
+      "center": [
+        -53,
+        -9
+      ],
+      "radius": 8.8,
+      "angle": 0,
+      "height": 5.6,
+      "reward": 2,
+      "mirrorReward": 2
+    },
+    {
+      "id": "red-buff",
+      "center": [
+        -8,
+        -65
+      ],
+      "radius": 9.0,
+      "angle": 135,
+      "height": 5.3,
+      "reward": 3,
+      "mirrorReward": 3
+    },
+    {
+      "id": "river-boss",
+      "center": [
+        -35,
+        -48
+      ],
+      "radius": 12.3,
+      "angle": 315,
+      "height": 6.8,
+      "reward": 4,
+      "mirrorReward": 5
+    },
+    {
+      "id": "west-small",
+      "center": [
+        -67,
+        20.5
+      ],
+      "radius": 5.8,
+      "angle": 0,
+      "height": 4.3,
+      "reward": 1,
+      "mirrorReward": 1
+    },
+    {
+      "id": "north-small",
+      "center": [
+        -72,
+        -44
+      ],
+      "radius": 7.8,
+      "angle": 315,
+      "height": 4.8,
+      "reward": 1,
+      "mirrorReward": 1
+    },
+    {
+      "id": "south-small",
+      "center": [
+        -29,
+        67
+      ],
+      "radius": 7.0,
+      "angle": 180,
+      "height": 4.7,
+      "reward": 1,
+      "mirrorReward": 1
+    }
+  ]
+}

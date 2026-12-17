@@ -1,0 +1,8 @@
+{
+  "description": "奶龙融耀：3D英雄、PBR峡谷、拖动施法与分层战斗音效",
+  "projectname": "奶龙融耀3D",
+  "setting": {
+    "es6": true
+  },
+  "compileType": "game"
+}

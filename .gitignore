@@ -1,0 +1,47 @@
+.DS_Store
+**/node_modules/
+**/target/
+**/.gradle/
+**/build/
+output/
+legacy/output/
+dist/
+
+# Local settings, credentials and generated binaries
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.keystore
+*.jks
+local.properties
+project.private.config.json
+.project
+.classpath
+.settings/
+.idea/
+__pycache__/
+*.pyc
+*.so
+desktop.ini
+
+# Rebuild editable models with tools/author-heroes.py
+*.blend
+*.blend[0-9]*
+/art/audio-source/*-mix.wav
+/art/audio-source/foley/
+/art/audio-source/RPG Sound Pack/
+/art/audio-source/thunder.wav
+/art/audio-source/park_ambience_river-cut.wav
+
+# Local archives and planning notes
+/legacy/mini-game-0.2/
+/legacy/mini-game-0.4/
+/legacy/玉者农药待办md文档/
+/legacy/assets/arena/source/*.zip
+/legacy/assets/arena/source/quaternius-stylized-nature-standard/glTF/
+/douyin-mini-game/README-ENHANCED.md
+/douyin-mini-game/preview-enhanced.html
+/douyin-mini-game/src/enhanced-*.js
+/legacy/mini-game-0.5/src/enhanced-*.js

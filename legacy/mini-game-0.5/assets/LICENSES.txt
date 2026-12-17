@@ -1,0 +1,29 @@
+Runtime asset credits for version 0.5
+
+Poly Haven, CC0. Leafy Grass, Mossy Rock and Cobblestone Floor 001 (Rob Tuytel).
+https://polyhaven.com/a/leafy_grass
+https://polyhaven.com/a/mossy_rock
+https://polyhaven.com/a/cobblestone_floor_001
+https://polyhaven.com/license
+
+Quaternius, Stylized Nature MegaKit Standard, CC0.
+Tree canopy, stone path and tall grass, repackaged with external textures.
+https://quaternius.com/packs/stylizednaturemegakit.html
+
+Four articulated heroes authored in Blender for this project, portraits rendered in Cycles.
+Cloud court artwork and skill icons created with ImageGen.
+
+Sound effects and ambience, CC0, edited and layered for this game.
+RPG Sound Pack by artisticdude
+https://opengameart.org/content/rpg-sound-pack
+75 CC0 Breaking / Falling / Hit SFX by rubberduck
+https://opengameart.org/content/75-cc0-breaking-falling-hit-sfx
+40 CC0 Water / Splash / Slime SFX by rubberduck
+https://opengameart.org/content/40-cc0-water-splash-slime-sfx
+Park Ambiences by Thimras
+https://opengameart.org/content/park-ambiences
+Storm & Siren by TinyWorlds
+https://lpc.opengameart.org/content/storm-siren
+
+CC0 legal text is included in LICENSE-CC0.txt.
+Production notes and source details are in art/SOURCES.md in the source project.

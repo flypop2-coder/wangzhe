@@ -1,0 +1,12 @@
+[workspace]
+members = [
+  "rust-core/game_core",
+  "rust-core/android_bridge",
+  "rust-core/wasm_bridge"
+]
+resolver = "2"
+
+[workspace.package]
+edition = "2021"
+license = "UNLICENSED"
+publish = false

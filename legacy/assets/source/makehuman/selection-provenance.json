@@ -1,0 +1,122 @@
+[
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "skins/young_asian_male/young_lightskinned_male_diffuse3.png",
+    "local": "young_lightskinned_male_diffuse3.png",
+    "crc32": 4054467912
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "skins/young_asian_female/young_lightskinned_female_diffuse3.png",
+    "local": "young_lightskinned_female_diffuse3.png",
+    "crc32": 1036941696
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "skins/young_asian_male/young_asian_male.mhmat",
+    "local": "young_asian_male.mhmat",
+    "crc32": 307453584
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "skins/young_asian_female/young_asian_female.mhmat",
+    "local": "young_asian_female.mhmat",
+    "crc32": 2611449671
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "eyes/high-poly/high-poly.obj",
+    "local": "high-poly.obj",
+    "crc32": 3977861638
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "eyes/high-poly/high-poly.mhclo",
+    "local": "high-poly.mhclo",
+    "crc32": 3747890432
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "eyes/materials/bluegreen_eye.png",
+    "local": "bluegreen_eye.png",
+    "crc32": 4196621807
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "eyes/materials/brown_eye.png",
+    "local": "brown_eye.png",
+    "crc32": 1664999219
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/ponytail01/ponytail01.obj",
+    "local": "ponytail01.obj",
+    "crc32": 2835480296
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/ponytail01/ponytail01.mhclo",
+    "local": "ponytail01.mhclo",
+    "crc32": 1792184878
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/ponytail01/ponytail01.mhmat",
+    "local": "ponytail01.mhmat",
+    "crc32": 1099673810
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/ponytail01/ponytail01_diffuse.png",
+    "local": "ponytail01_diffuse.png",
+    "crc32": 3412443288
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/long01/long01.obj",
+    "local": "long01.obj",
+    "crc32": 1344197710
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/long01/long01.mhclo",
+    "local": "long01.mhclo",
+    "crc32": 1883604236
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/long01/long01.mhmat",
+    "local": "long01.mhmat",
+    "crc32": 2265657150
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/long01/long01_diffuse.png",
+    "local": "long01_diffuse.png",
+    "crc32": 404196468
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/short02/short02.obj",
+    "local": "short02.obj",
+    "crc32": 1005823987
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/short02/short02.mhclo",
+    "local": "short02.mhclo",
+    "crc32": 377146603
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/short02/short02.mhmat",
+    "local": "short02.mhmat",
+    "crc32": 367839644
+  },
+  {
+    "source_archive": "https://files.makehumancommunity.org/asset_packs/makehuman_system_assets/makehuman_system_assets_cc0.zip",
+    "member": "hair/short02/short02_diffuse.png",
+    "local": "short02_diffuse.png",
+    "crc32": 1488863504
+  }
+]

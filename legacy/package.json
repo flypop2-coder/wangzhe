@@ -1,0 +1,24 @@
+{
+  "name": "original-3d-mobile-moba-prototype",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "check": "node --check src/game.js && node --check src/rustCoreAdapter.js && node --check src/heroes.js && node --check src/items.js && node --check src/jungle.js && node --check src/lanes.js && node --check src/map.js && node --check src/runtime.js && node --check src/skills.js && node --check src/structures.js && node --check src/vfx.js && node --check src/matchReview.js && node --check src/matchShare.js && node --check scripts/web-report-smoke.mjs && node --check scripts/wasm-core-event-smoke.mjs && npm run web:report:smoke && npm run wasm:core:smoke",
+    "web:report:smoke": "node scripts/web-report-smoke.mjs",
+    "wasm:core:smoke": "node scripts/wasm-core-event-smoke.mjs",
+    "rust:test": "cargo test --workspace",
+    "wasm:build": "wasm-pack build rust-core/wasm_bridge --target web --out-dir pkg",
+    "android:rust:arm64": "cargo ndk -t arm64-v8a -o android/app/src/main/jniLibs build -p android_bridge --release",
+    "android:rust:all": "cargo ndk -t armeabi-v7a -t arm64-v8a -t x86 -t x86_64 -o android/app/src/main/jniLibs build -p android_bridge --release",
+    "android:smoke:emulator": "bash scripts/android-emulator-smoke.sh",
+    "android:run": "bash scripts/android-device-run.sh"
+  },
+  "dependencies": {
+    "three": "latest"
+  },
+  "devDependencies": {
+    "vite": "latest"
+  }
+}

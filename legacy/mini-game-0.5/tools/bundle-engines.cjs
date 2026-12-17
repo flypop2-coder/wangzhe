@@ -1,0 +1,3 @@
+const path=require('node:path'),fs=require('node:fs');const root=path.resolve(__dirname,'../douyin-mini-game');const esbuild=require(path.join(root,'node_modules/esbuild'));
+for(const [entry,name,file] of [['framework-entry.mjs','MobaFramework','kontra'],['scene3d-entry.mjs','Moba3D','scene3d']]){esbuild.buildSync({entryPoints:[path.join(root,'src',entry)],bundle:true,format:'iife',globalName:name,minify:true,outfile:path.join(root,'vendor',file+'.js'),footer:{js:`if(typeof module!=='undefined')module.exports=${name};`}});}
+for(const [pkg,name] of [['three','THREE'],['kontra','KONTRA']])fs.copyFileSync(path.join(root,'node_modules',pkg,'LICENSE'),path.join(root,'vendor',name+'-LICENSE.txt'));

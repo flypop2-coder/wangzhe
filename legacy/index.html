@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>原创 3D MOBA 原型</title>
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <div id="app">
+      <canvas id="game" aria-label="原创 3D MOBA 游戏画面"></canvas>
+      <div id="hud">
+        <div class="top-bar">
+          <div class="team blue">蓝方 <span id="blueScore">0</span></div>
+          <div class="timer" id="timer">00:00</div>
+          <div class="team red">红方 <span id="redScore">0</span></div>
+        </div>
+        <div class="hero-card">
+          <div class="avatar" id="avatar">铠</div>
+          <div class="bars">
+            <div class="hero-name" id="heroName">玄甲先锋</div>
+            <div class="gold" id="gold">金币 500</div>
+            <div class="bar hp"><span id="hpBar"></span></div>
+            <div class="bar energy"><span id="energyBar"></span></div>
+            <div class="stats" id="stats">Lv.1 0 / 100</div>
+          </div>
+        </div>
+        <button class="shop-open" id="shopOpen">装备</button>
+        <button class="debug-open" id="debugToggle" aria-pressed="true">调试</button>
+        <div class="shop hidden" id="shop">
+          <div class="shop-head">
+            <div class="shop-title">装备商店</div>
+            <button id="shopClose" class="shop-close">关闭</button>
+          </div>
+          <div class="shop-items" id="shopItems"></div>
+        </div>
+        <div class="player-stats" id="playerStats"></div>
+        <div class="debug-panel" id="debugPanel">
+          <div class="debug-head">
+            <span>战斗调试</span>
+            <span id="debugMetrics">FPS --</span>
+          </div>
+          <div class="combat-log" id="combatLog"></div>
+        </div>
+        <div class="mini-map" id="miniMap"></div>
+        <div class="joystick" id="joystick"><span id="stick"></span></div>
+        <div class="skills">
+          <button id="recall" class="utility">回城</button>
+          <button id="recover" class="utility">恢复</button>
+          <button id="skill1" class="skill">突进</button>
+          <button id="skill2" class="skill">护域</button>
+          <button id="skill3" class="skill ultimate">天击</button>
+          <button id="attack" class="attack">普攻</button>
+        </div>
+        <div class="roster" id="roster">阵容：楚汉战将、隋唐骑将、原创动力装甲</div>
+        <div class="notice" id="notice">三路推进，摧毁敌方核心获胜</div>
+        <div class="match-result hidden" id="matchResult" aria-live="polite">
+          <div class="result-kicker" id="resultKicker">对局结束</div>
+          <div class="result-title" id="resultTitle">胜利</div>
+          <div class="result-reason" id="resultReason">敌方核心已被摧毁</div>
+          <div class="result-grid">
+            <div>
+              <span>用时</span>
+              <strong id="resultTime">00:00</strong>
+            </div>
+            <div>
+              <span>比分</span>
+              <strong id="resultScore">0 : 0</strong>
+            </div>
+            <div>
+              <span>个人</span>
+              <strong id="resultKda">0 / 0 / 0</strong>
+            </div>
+            <div>
+              <span>经济</span>
+              <strong id="resultGold">500</strong>
+            </div>
+          </div>
+          <div class="result-board" id="resultBoard"></div>
+          <div class="result-review" id="resultReview"></div>
+          <div class="result-share" id="resultShare"></div>
+          <div class="result-timeline" id="resultTimeline"></div>
+          <div class="result-actions">
+            <button class="result-export" id="resultExport">导出战报</button>
+          </div>
+          <button class="result-restart" id="resultRestart">再开一局</button>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/game.js"></script>
+  </body>
+</html>
