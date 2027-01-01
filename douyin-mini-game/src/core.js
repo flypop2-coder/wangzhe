@@ -46,7 +46,7 @@ class Match {
   const travel=shape==='cone'?0:range*(shape==='dash'?1:strength);
   return {index,style,shape,range,r,angle:.65,fromX:p.x,fromY:p.y,x:clamp(p.x+dx*travel,35,1165),y:clamp(p.y+dy*travel,35,685),dx,dy,color:skillColors[style]};
  }
- skill(index,aim){const p=this.player;if(!Number.isInteger(index)||index<0||index>2||this.winner!==null||p.hp<=0||this.cooldowns[index]>0)return false;
+ skill(index,aim){const p=this.player;if(!Number.isInteger(index)||index<0||index>2||this.winner!==null||p.hp<=0||this.cooldowns[index]>0||this.time<(p.castUntil||0))return false;
   this.recalling=0;this.cooldowns[index]=[5,9,12][index];const style=p.style;
   p.castUntil=this.time+.5;p.castIndex=index;
   if(index===2){p.hp=Math.min(p.maxHp,p.hp+240);this.emit('heal',{x:p.x,y:p.y,player:true});}
